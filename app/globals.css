@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+:root {
+  --navy: #0d1b2e;
+  --navy2: #162540;
+  --gold: #c9a84c;
+  --gold-lt: #e8c97a;
+  --cream: #f8f5ef;
+  --red: #c0392b;
+  --red-dark: #a93226;
+  --red-light: #e5958c;
+}
+
+html { scroll-behavior: smooth; }
+body { overflow-x: hidden; }
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.animate-marquee { animation: marquee 22s linear infinite; }
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+.animate-spin-slow { animation: spin 1s linear infinite; }
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.fade-up { animation: fadeUp 0.6s ease forwards; }
+
+/* Smooth transition for all interactive elements */
+* { transition-property: color, background-color, border-color, box-shadow, transform;
+    transition-timing-function: ease;
+    transition-duration: 0.2s; }
+
+:root {
+  --font-playfair: 'Playfair Display', serif;
+}
